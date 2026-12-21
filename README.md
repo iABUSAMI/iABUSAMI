@@ -49,7 +49,7 @@ My security experience comes from virtual labs, TryHackMe, beginner CTFs and cou
 
 ## Skills
 
-**Strong:** Java, C and C++, object-oriented programming, networking, Linux and Windows, cybersecurity fundamentals
+**Strong:** Java, and C, object-oriented programming, networking, Linux and Windows, cybersecurity fundamentals
 
 **Working:** Nmap, Burp Suite, SQLmap, Wireshark, Metasploit and Kali Linux in lab settings, Git, log analysis, Python, SQL and databases, data visualisation, cloud computing
 
