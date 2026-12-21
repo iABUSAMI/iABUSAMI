@@ -36,13 +36,24 @@ Send me a short description of what you have and I will reply with a scope and a
 
 More projects, including a security report write-up and a secrets-detection tool, will be added here once they are finished.
 
+## Hands-on experience
+
+My security experience comes from virtual labs, TryHackMe, beginner CTFs and course projects. I am at a beginner-to-junior level and I describe it that way.
+
+- **Network reconnaissance and enumeration:** Nmap scans, service identification on standard and non-standard ports, and SSH access in lab machines
+- **Web security labs:** Burp Suite, SQL injection testing with SQLmap, HTTP request analysis and client-side code inspection
+- **Log investigation:** a simulated incident for a manufacturing company, where I found automated API requests at exact hourly intervals in a large web log, traced them to one internal IP address and checked the authentication sequence
+- **Passwords and cryptography:** John the Ripper, Hashcat and an AES-CBC challenge solved with Python
+- **Reporting:** lab write-ups with screenshots as evidence, and a vulnerability assessment project report
+- **AI-assisted development:** Claude Code in Action badge
+
 ## Skills
 
 **Strong:** Java, C and C++, object-oriented programming, networking, Linux and Windows, cybersecurity fundamentals
 
-**Working:** Python, SQL and databases, data visualisation, cloud computing, machine learning basics
+**Working:** Nmap, Burp Suite, SQLmap, Wireshark, Metasploit and Kali Linux in lab settings, Git, log analysis, Python, SQL and databases, data visualisation, cloud computing
 
-**Learning:** cryptography in practice, penetration testing methodology (authorised labs only)
+**Learning:** cryptography in practice, API security, professional vulnerability assessment reporting, penetration testing methodology (authorised labs only)
 
 <p>
   <img src="https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white" alt="Java">
@@ -57,7 +68,8 @@ More projects, including a security report write-up and a secrets-detection tool
 
 ## Learning now
 
-- TryHackMe: Pre-Security and Security 101 completed, working toward bug bounty and web security paths
+- TryHackMe: Pre-Security and Security 101 completed, plus rooms on pentesting fundamentals, passive and active reconnaissance, vulnerability databases, vulnerability scanning tools and network services
+- Next: web security paths and beginner bug bounty programs
 - Python for automation and data work
 
 ## Ethics
