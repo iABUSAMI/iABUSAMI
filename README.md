@@ -6,6 +6,8 @@
 </p>
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/abdalfatah-salhab/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:abusami200519@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-1F2937?logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://tryhackme.com/p/iABUSAMI"><img src="https://img.shields.io/badge/TryHackMe-iABUSAMI-212C42?logo=tryhackme&logoColor=white" alt="TryHackMe"></a>
 </p>
 
@@ -49,7 +51,7 @@ My security experience comes from virtual labs, TryHackMe, beginner CTFs and cou
 
 ## Skills
 
-**Strong:** Java, and C, object-oriented programming, networking, Linux and Windows, cybersecurity fundamentals
+**Strong:** Java, C and C++, object-oriented programming, networking, Linux and Windows, cybersecurity fundamentals
 
 **Working:** Nmap, Burp Suite, SQLmap, Wireshark, Metasploit and Kali Linux in lab settings, Git, log analysis, Python, SQL and databases, data visualisation, cloud computing
 
