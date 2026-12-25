@@ -6,6 +6,7 @@
 </p>
 
 <p align="center">
+  <a href="https://iabusami.github.io/portfolio.github.io/"><img src="https://img.shields.io/badge/Portfolio-Visit-4D6B12" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/abdalfatah-salhab/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:abusami200519@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-1F2937?logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://tryhackme.com/p/iABUSAMI"><img src="https://img.shields.io/badge/TryHackMe-iABUSAMI-212C42?logo=tryhackme&logoColor=white" alt="TryHackMe"></a>
@@ -15,9 +16,9 @@
 
 ## About
 
-I study Computer Science at Albukhary International University (AIU), Malaysia, with a focus on cybersecurity. My coursework covers vulnerability assessment, networking, databases, cloud computing and information visualisation. I work in English and Arabic.
+I study Computer Science at Albukhary International University (AIU), Malaysia, with a focus on cybersecurity, and I made the Dean's List in Semester 3, 2026. My coursework covers vulnerability assessment, networking, databases, cloud computing and information visualisation. I work in English and Arabic.
 
-I am currently open to **remote freelance projects** in the areas below.
+I am working towards a junior penetration testing role, and I am open to **internships** and **remote freelance projects**.
 
 ## What I can help with
 
@@ -34,9 +35,9 @@ Send me a short description of what you have and I will reply with a scope and a
 
 | Project | What it shows | Stack |
 | --- | --- | --- |
+| [**SecretGuard**](https://iabusami.github.io/portfolio.github.io/#case/secretguard) | Detects secrets exposed in source code and configuration files. Found 10 of 10 planted secrets with no false positives on a 15-case test set written for the project. Repository is private. | Python, Flask |
 | [**California road accidents dashboard**](https://github.com/iABUSAMI/ca-accidents-dashboard) | Interactive three-page dashboard (When, Where, Why) with sidebar filters, built on 450,472 cleaned accident records. [Live app](https://ca-accidents-dashboard.streamlit.app/) | Python, Streamlit |
-
-More projects, including a security report write-up and a secrets-detection tool, will be added here once they are finished.
+| [**Job Rotation & Multi-Skill Planner**](https://iabusami.github.io/portfolio.github.io/#case/job-rotation) | Final-year project by a team of three, in progress. I am the Lead System Architect and built the full front end. | Tailwind CSS, shadcn/ui |
 
 ## Hands-on experience
 
@@ -47,7 +48,15 @@ My security experience comes from virtual labs, TryHackMe, beginner CTFs and cou
 - **Log investigation:** a simulated incident for a manufacturing company, where I found automated API requests at exact hourly intervals in a large web log, traced them to one internal IP address and checked the authentication sequence
 - **Passwords and cryptography:** John the Ripper, Hashcat and an AES-CBC challenge solved with Python
 - **Reporting:** lab write-ups with screenshots as evidence, and a vulnerability assessment project report
-- **AI-assisted development:** Claude Code in Action badge
+
+## Certificates
+
+- [Ethical Hacker](https://www.credly.com/badges/e97af35a-b97d-4acb-a4e0-8fc4beeaa6d9), Cisco
+- [Cyber Job Simulation](https://www.theforage.com/completion-certificates/9PBTqmSxAf6zZTseP/E9pA6qsdbeyEkp3ti_9PBTqmSxAf6zZTseP_6b296fd760c081e781e9c124_1797886358858_completion_certificate.pdf), Deloitte Australia via Forage
+- [Ghost Operative (Linux)](https://breachlab.org/u/abdalfatah_salhab/certificate/ghost), BreachLab
+- [Pre Security](https://tryhackme.com/certificate/THM-JUDB7LGLAE), TryHackMe
+- [Claude Code in Action](https://academy.claude.com/verify/72ca687990a5a68b1839c9b4c24d7717), Anthropic
+- [Introduction to Generative AI](https://www.skills.google/public_profiles/7218723e-7f5f-4de3-b06b-6ddc59cce009/badges/30494792), Google
 
 ## Skills
 
@@ -70,7 +79,7 @@ My security experience comes from virtual labs, TryHackMe, beginner CTFs and cou
 
 ## Learning now
 
-- TryHackMe: Pre-Security and Security 101 completed, plus rooms on pentesting fundamentals, passive and active reconnaissance, vulnerability databases, vulnerability scanning tools and network services
+- TryHackMe: Pre Security completed and Cyber Security 101 in progress (38 of 55 rooms), plus rooms on pentesting fundamentals, passive and active reconnaissance, vulnerability databases, vulnerability scanning tools and network services
 - Next: web security paths and beginner bug bounty programs
 - Python for automation and data work
 
