@@ -54,6 +54,7 @@ My security experience comes from virtual labs, TryHackMe, beginner CTFs and cou
 - [Ethical Hacker](https://www.credly.com/badges/e97af35a-b97d-4acb-a4e0-8fc4beeaa6d9), Cisco
 - [Cyber Job Simulation](https://www.theforage.com/completion-certificates/9PBTqmSxAf6zZTseP/E9pA6qsdbeyEkp3ti_9PBTqmSxAf6zZTseP_6b296fd760c081e781e9c124_1797886358858_completion_certificate.pdf), Deloitte Australia via Forage
 - [Ghost Operative (Linux)](https://breachlab.org/u/abdalfatah_salhab/certificate/ghost), BreachLab
+- [Cyber Security 101](https://tryhackme.com/certificate/THM-OP9ISJ4ZOH), TryHackMe
 - [Pre Security](https://tryhackme.com/certificate/THM-JUDB7LGLAE), TryHackMe
 - [Claude Code in Action](https://academy.claude.com/verify/72ca687990a5a68b1839c9b4c24d7717), Anthropic
 - [Introduction to Generative AI](https://www.skills.google/public_profiles/7218723e-7f5f-4de3-b06b-6ddc59cce009/badges/30494792), Google
@@ -79,7 +80,7 @@ My security experience comes from virtual labs, TryHackMe, beginner CTFs and cou
 
 ## Learning now
 
-- TryHackMe: Pre Security completed and Cyber Security 101 in progress (38 of 55 rooms), plus rooms on pentesting fundamentals, passive and active reconnaissance, vulnerability databases, vulnerability scanning tools and network services
+- TryHackMe: Pre Security and Cyber Security 101 paths completed, Jr Penetration Tester path in progress, plus rooms on pentesting fundamentals, passive and active reconnaissance, vulnerability databases, vulnerability scanning tools and network services
 - Next: web security paths and beginner bug bounty programs
 - Python for automation and data work
 
