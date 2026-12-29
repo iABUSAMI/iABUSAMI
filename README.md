@@ -35,7 +35,7 @@ Send me a short description of what you have and I will reply with a scope and a
 
 | Project | What it shows | Stack |
 | --- | --- | --- |
-| [**SecretGuard**](https://iabusami.github.io/portfolio.github.io/#case/secretguard) | Detects secrets exposed in source code and configuration files. Found 10 of 10 planted secrets with no false positives on a 15-case test set written for the project. Repository is private. | Python, Flask |
+| [**SecretGuard**](https://iabusami.github.io/portfolio.github.io/#case/secretguard) | A web-based secret scanner, with a command line too, for source code and configuration files. Found 15 of 15 planted secrets with no false positives on a 21-case test set written for the project. Repository is private. | Python, Flask |
 | [**California road accidents dashboard**](https://github.com/iABUSAMI/ca-accidents-dashboard) | Interactive three-page dashboard (When, Where, Why) with sidebar filters, built on 450,472 cleaned accident records. [Live app](https://ca-accidents-dashboard.streamlit.app/) | Python, Streamlit |
 | [**Job Rotation & Multi-Skill Planner**](https://iabusami.github.io/portfolio.github.io/#case/job-rotation) | Final-year project by a team of three, in progress. I am the Lead System Architect and built the full front end. | Tailwind CSS, shadcn/ui |
 
